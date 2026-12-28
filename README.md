@@ -23,7 +23,7 @@ Each release lists the SHA-256 checksum of its DMG. To check the file you
 downloaded, run this in Terminal and compare the result:
 
 ```sh
-shasum -a 256 Jomon-Imago-1.0.0.dmg
+shasum -a 256 Jomon-Imago-1.0.1.dmg
 ```
 
 ## Reporting a bug
@@ -67,7 +67,7 @@ Web用の画像を、素早く、軽く。Jomon Imago は、Kurashina Design が
 署名と公証を済ませた DMG を、サイトか [Releases](https://github.com/kurashina-design/jomon-imago-releases/releases) からダウンロードしてください。各リリースに DMG の SHA-256 を載せています。ダウンロードしたファイルを確かめるには、ターミナルで次を実行し、結果を見比べてください。
 
 ```sh
-shasum -a 256 Jomon-Imago-1.0.0.dmg
+shasum -a 256 Jomon-Imago-1.0.1.dmg
 ```
 
 ### 不具合の報告
